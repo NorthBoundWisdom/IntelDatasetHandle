@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 5,
+  "AppConfigs": {
+    "WELD_QML_RUNTIME": "/path/to/Qt/6.11.2/macos/bin/qml",
+    "WELD_DATASET_HOME": "/path/to/Datasets/IntelWelding",
+    "WELD_DATASET_ROOT": "/path/to/Datasets/IntelWelding/extracted/raid/intel_robotic_welding_dataset",
+    "WELD_DATASET_ARCHIVE": "/path/to/Datasets/IntelWelding/intel_robotic_welding_dataset.tar.gz",
+    "WELD_EXTRACTED_ROOT": "/path/to/Datasets/IntelWelding/extracted",
+    "WELD_WORKSPACE": "/path/to/Datasets/IntelWelding/workspace",
+    "WELD_SCAN_WORKERS": "8"
+  },
+  "cmakeEnvironment": {},
+  "cmakeCacheVariables": {},
+  "terminalPath": {
+    "mac": [
+      "/path/to/Qt/6.11.2/macos/bin"
+    ]
+  },
+  "depsMode": "pinned",
+  "depsManualPath": {},
+  "dependencies": {},
+  "assets": {}
+}
