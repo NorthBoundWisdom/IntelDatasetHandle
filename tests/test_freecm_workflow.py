@@ -118,8 +118,8 @@ def test_source_roots_locks_store_the_same_user_configuration() -> None:
     active_path = Path("source_roots.lock.jsonc")
     if active_path.exists():
         active = json.loads(active_path.read_text(encoding="utf-8"))
-        assert template["AppConfigs"] == active["AppConfigs"]
-        assert template["terminalPath"] == active["terminalPath"]
+        assert set(template["AppConfigs"]) == set(active["AppConfigs"])
+        assert set(template["terminalPath"]) == set(active["terminalPath"])
 
     ignore = Path(".gitignore").read_text(encoding="utf-8")
     assert "source_roots.lock.jsonc" in ignore

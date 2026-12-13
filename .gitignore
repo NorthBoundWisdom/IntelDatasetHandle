@@ -33,6 +33,7 @@ config/local.yaml
 .idea/
 .vscode/
 .freecm
+/FreeCM/
 source_roots.lock.jsonc
 .source_roots.lock.jsonc.lock
 .freecm.workspace.lock
